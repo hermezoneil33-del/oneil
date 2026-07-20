@@ -234,3 +234,66 @@ footer p {
   .image-flip { min-height: 0; }
   .flip-panel img { height: auto; }
 }
+
+
+.image-toggle-project {
+  align-items: stretch;
+}
+
+.image-toggle {
+  position: relative;
+  min-height: 520px;
+  background: #f1e3db;
+  overflow: hidden;
+}
+
+.image-toggle input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.toggle-panel {
+  margin: 0;
+  height: 100%;
+}
+
+.toggle-panel img {
+  width: 100%;
+  height: 100%;
+  min-height: 520px;
+  max-height: 610px;
+  object-fit: cover;
+  background: #f7eee8;
+}
+
+.rbmk-core {
+  display: none;
+}
+
+#rbmk-core-toggle:checked ~ .rbmk-closed {
+  display: none;
+}
+
+#rbmk-core-toggle:checked ~ .rbmk-core {
+  display: block;
+}
+
+.toggle-button {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  cursor: pointer;
+  border: 1px solid var(--line);
+  background: var(--coral);
+  color: white;
+  border-radius: 999px;
+  padding: 8px 15px;
+  font-size: .92rem;
+  box-shadow: 0 10px 24px rgba(92, 55, 38, .12);
+}
+
+@media (max-width: 800px) {
+  .image-toggle { min-height: 0; }
+  .toggle-panel img { min-height: 240px; height: auto; }
+}
